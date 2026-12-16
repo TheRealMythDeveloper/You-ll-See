@@ -32,6 +32,6 @@ You'll See is a small multiplayer game project experimenting with swinging physi
 **IT WAS USED FOR CSS. OF COURSE IT WAS. I SUCK AT VISUAL CSS. AND COMBINING THAT WITH JS STILL SUCKS.**
 **AI was also used for debugging mace physics.**
 **I had a lot of trouble figuring out why my mace wasnt working according to real mace physics**
-
+AI also helped with server debugging. Which I had a lot of.
 *Ai was also used for a small amount of time for formatting. But I quickly moved away from that, for personal reasons.*
 **The AI helped with THESE THINGS ONLY.**
